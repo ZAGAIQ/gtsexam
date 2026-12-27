@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340">
+<rect width="720" height="340" fill="white"/>
+<path d="M25 92H172Q129 191 194 287H25Z" fill="#d8f3fa"/>
+<g fill="none" stroke="#174354" stroke-width="6"><path d="M184 62A219 219 0 0 0 184 288" stroke="#008779" stroke-width="12"/><path d="M177 75L372 175L177 275M159 130L252 236M159 220L252 114" stroke-width="5"/><path d="M377 175l-21 35h42zM340 210H414M25 292H690"/><circle cx="372" cy="175" r="9" fill="#fff"/></g>
+<g stroke="#2185af" stroke-width="3" fill="none"><path d="M27 92H165M61 175H144l-11 -7m11 7l-11 7M65 241L154 222l-13 -6m13 6l-9 10"/><path d="M134 175H359M143 225L360 178" stroke-dasharray="6 6" stroke-width="1.5"/></g>
+<g font-family="Arial" font-size="21" fill="#174354"><text x="32" y="74">Вода</text><text x="202" y="49">Обшивка</text><text x="315" y="103">Нога</text><text x="437" y="169">Опорный шарнир</text><text x="254" y="324">Порог</text></g>
+<path d="M198 44L180 63M310 98L268 122M430 165L383 174" fill="none" stroke="#174354" stroke-width="2"/></svg>
